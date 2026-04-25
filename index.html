@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekranın Ardındaki Sesler - Güzel Konak İmam Hatip Ortaokulu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. Header (Üst Menü) -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#home" class="logo-link">
+                    <span class="logo-title">Ekranın Ardındaki Sesler</span>
+                    <span class="school-name">Güzel Konak İmam Hatip Ortaokulu</span>
+                </a>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">Ana Sayfa</a></li>
+                    <li><a href="#exhibition">Sergi</a></li>
+                    <li><a href="#about">Proje Hakkında</a></li>
+                    <li><a href="#support">Destek Al</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-icon" id="mobileMenuIcon">
+                <span>&#9776;</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section (Karşılama Alanı) -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Güzel Konak'ın Ardındaki Seslere <span class="highlight">Kulak Ver</span></h1>
+                <p>Sayılar değil, yaşanmışlıklar... Okulumuzdaki gerçek siber zorbalık hikayelerinden oluşan dijital farkındalık sergimize hoş geldin.</p>
+                <a href="#exhibition" class="btn btn-primary">Sergiyi Gez</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Sergi Alanı (Hikayeler Galerisi) -->
+    <section id="exhibition" class="exhibition section-padding">
+        <div class="container">
+            <h2 class="section-title">Hikayeler Galerisi</h2>
+            <p class="section-subtitle">Aşağıdaki kartlara tıklayarak öğrencilerimizin isimsiz olarak paylaştığı gerçek hikayeleri okuyabilirsiniz.</p>
+            
+            <div class="gallery-grid">
+                <!-- Hikaye Kartı 1 -->
+                <div class="story-card" data-story="1">
+                    <div class="card-visual visual-1"></div>
+                    <div class="card-content">
+                        <h3>Sessiz Dışlanma</h3>
+                        <p>Sınıftaki herkesin olduğu bir gruptan aniden çıkarıldım ve okulda görünmez oldum...</p>
+                    </div>
+                </div>
+
+                <!-- Hikaye Kartı 2 -->
+                <div class="story-card" data-story="2">
+                    <div class="card-visual visual-2"></div>
+                    <div class="card-content">
+                        <h3>Sahte Profilin Arkasındaki Yüz</h3>
+                        <p>Adıma açılan bir sahte hesaptan diğer çocuklara kaba mesajlar atılmıştı...</p>
+                    </div>
+                </div>
+
+                <!-- Hikaye Kartı 3 -->
+                <div class="story-card" data-story="3">
+                    <div class="card-visual visual-3"></div>
+                    <div class="card-content">
+                        <h3>Oyun Odasındaki Zorba</h3>
+                        <p>Çevrimiçi oyunda sürekli yeteneklerimle ve sesimle dalga geçildi...</p>
+                    </div>
+                </div>
+
+                <!-- Hikaye Kartı 4 -->
+                <div class="story-card" data-story="4">
+                    <div class="card-visual visual-4"></div>
+                    <div class="card-content">
+                        <h3>Silinmeyen Kötü Yorumlar</h3>
+                        <p>Evdeki bilgisayarımdan yüklediğim videomun altına kırıcı yorumlar yazıldı...</p>
+                    </div>
+                </div>
+
+                <!-- Hikaye Kartı 5 -->
+                <div class="story-card" data-story="5">
+                    <div class="card-visual visual-5"></div>
+                    <div class="card-content">
+                        <h3>Ortak Grupta Alay Konusu Olmak</h3>
+                        <p>Sorduğum soru ekran görüntüsü alınıp başka grupta dalga geçildi...</p>
+                    </div>
+                </div>
+
+                <!-- Hikaye Kartı 6 -->
+                <div class="story-card" data-story="6">
+                    <div class="card-visual visual-6"></div>
+                    <div class="card-content">
+                        <h3>İsimsiz ve Kırıcı Anketler</h3>
+                        <p>İnternette 'Sınıfın en sevilmeyen kişisi kim?' diye isimsiz bir anket açılmıştı...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal (Pop-up) Yapısı -->
+    <div class="modal" id="storyModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- İçerik JavaScript ile dinamik olarak eklenecek -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Proje Hakkında (Metodoloji) -->
+    <section id="about" class="about section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">Proje Hakkında</h2>
+            <p class="section-subtitle">TÜBİTAK Projesi Metodolojimiz</p>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon-circle"></div>
+                    <h3>Amacımız</h3>
+                    <p>Öğrenciler arasında empati kurmak ve siber zorbalık konusunda farkındalık yaratmak.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-circle"></div>
+                    <h3>Nasıl Yaptık?</h3>
+                    <p>Ortaokul öğrencilerimizin anonim hikayelerini derledik ve bu dijital sergide bir araya getirdik.</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon-circle"></div>
+                    <h3>Sonuç</h3>
+                    <p>Daha güvenli, empatik ve bilinçli bir dijital okul iklimi oluşturmak.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Destek ve İletişim -->
+    <section id="support" class="support section-padding">
+        <div class="container support-container">
+            <div class="support-content">
+                <h2>Yalnız Değilsin. Destek Alabilirsin!</h2>
+                <p>Eğer sen veya bir arkadaşın siber zorbalığa maruz kalıyorsa, Güzel Konak İmam Hatip Ortaokulu rehberlik servisimizle iletişime geçmekten çekinme.</p>
+                <a href="#" class="btn btn-secondary">Rehberlik Servisine Ulaş</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ekranın Ardındaki Sesler - Güzel Konak İmam Hatip Ortaokulu TÜBİTAK Projesi.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Dosyası -->
+    <script src="script.js"></script>
+</body>
+</html>

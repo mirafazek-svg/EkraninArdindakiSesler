@@ -1,0 +1,510 @@
+/* ==========================================================================
+   CSS Değişkenleri (Renk Paleti ve Genel Ayarlar)
+   ========================================================================== */
+:root {
+    /* Güven veren, sakinleştirici pastel tonlar */
+    --primary-color: #a78bfa;     /* Pastel Mor */
+    --primary-hover: #8b5cf6;
+    --primary-light: #f5f3ff;
+    
+    --secondary-color: #34d399;   /* Pastel Yeşil */
+    --secondary-hover: #10b981;
+    
+    --text-main: #334155;         /* Koyu gri okunaklı metin */
+    --text-muted: #64748b;        /* Daha açık gri */
+    --text-dark: #0f172a;         /* Başlıklar için en koyu gri */
+    
+    --bg-main: #ffffff;           /* Temiz beyaz arkaplan */
+    --bg-light: #f8fafc;
+    --bg-support: #f0fdf4;        /* Destek bölümü için çok açık pastel yeşil tonu */
+    
+    --white: #ffffff;
+    
+    /* Gölgelendirmeler - Daha yumuşak ve geniş */
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+    
+    --transition: all 0.3s ease;
+}
+
+/* ==========================================================================
+   Genel Sıfırlamalar ve Ayarlar
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-main);
+    line-height: 1.8;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==========================================================================
+   Ortak Sınıflar (Ferahlık ve Orantı için geniş padding/margin'ler)
+   ========================================================================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px; /* Kenarlardan ferah boşluk */
+}
+
+.section-padding {
+    padding: 120px 0; /* Bölümler arası geniş boşluk */
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    margin-bottom: 80px;
+}
+
+.bg-light {
+    background-color: var(--bg-light);
+}
+
+.highlight {
+    color: var(--primary-color);
+}
+
+/* ==========================================================================
+   Buton Tasarımları
+   ========================================================================== */
+.btn {
+    display: inline-block;
+    padding: 18px 40px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+    outline: none;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+    background-color: var(--secondary-color);
+    color: var(--white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-hover);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+/* ==========================================================================
+   1. Header (Sticky Navbar)
+   ========================================================================== */
+.header {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 24px 0; /* Ferah header */
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.logo-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.2;
+}
+
+.school-name {
+    font-size: 1rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.nav-menu ul {
+    display: flex;
+    gap: 40px; /* Menü öğeleri arası geniş boşluk */
+}
+
+.nav-menu a {
+    font-weight: 500;
+    font-size: 1.1rem;
+    color: var(--text-main);
+    transition: var(--transition);
+}
+
+.nav-menu a:hover {
+    color: var(--primary-color);
+}
+
+.mobile-menu-icon {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--text-dark);
+}
+
+/* ==========================================================================
+   2. Hero Section
+   ========================================================================== */
+.hero {
+    min-height: 80vh; /* Ekranı kaplayan ferah his */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, var(--bg-main) 0%, var(--primary-light) 100%);
+    padding: 100px 0;
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    line-height: 1.2;
+    margin-bottom: 30px;
+    color: var(--text-dark);
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    color: var(--text-muted);
+    margin-bottom: 50px;
+    line-height: 1.8;
+}
+
+/* ==========================================================================
+   3. Sergi Alanı (Hikayeler Galerisi - CSS Grid)
+   ========================================================================== */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Geniş kartlar */
+    gap: 50px; /* Kartlar arası ferah boşluk */
+}
+
+.story-card {
+    background-color: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    cursor: pointer;
+    border: 1px solid rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+}
+
+.story-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-visual {
+    height: 240px;
+    width: 100%;
+}
+
+/* Her kart için pastel renk tonları */
+.visual-1 { background-color: #bfdbfe; } /* Açık mavi */
+.visual-2 { background-color: #ddd6fe; } /* Açık mor */
+.visual-3 { background-color: #bbf7d0; } /* Açık yeşil */
+.visual-4 { background-color: #fecdd3; } /* Açık pembe */
+.visual-5 { background-color: #fef08a; } /* Açık sarı */
+.visual-6 { background-color: #fed7aa; } /* Açık turuncu */
+
+.card-content {
+    padding: 40px; /* İçerik için geniş boşluk */
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.card-content p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   Modal (Pop-up) Tasarımı (Okunaklı ve Ferah)
+   ========================================================================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.modal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+}
+
+.modal-content {
+    background-color: var(--white);
+    padding: 60px 80px; /* Çok ferah modal içi boşluklar */
+    border-radius: 32px;
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+    box-shadow: var(--shadow-lg);
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.modal.show .modal-content {
+    transform: translateY(0);
+}
+
+.close-btn {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: var(--text-muted);
+    font-size: 40px;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-btn:hover {
+    color: var(--text-dark);
+}
+
+.modal-body h3 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.modal-body p {
+    color: var(--text-main);
+    line-height: 2;
+    font-size: 1.3rem; /* Okunması kolay büyük metin */
+}
+
+/* ==========================================================================
+   4. Proje Hakkında (About Section)
+   ========================================================================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+}
+
+.about-card {
+    background-color: var(--white);
+    padding: 60px 40px;
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.about-card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-5px);
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 30px;
+    border-radius: 50%;
+    background-color: var(--primary-light);
+}
+
+.about-card h3 {
+    font-size: 1.6rem;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
+   5. Destek ve İletişim
+   ========================================================================== */
+.support {
+    background-color: var(--bg-support);
+    text-align: center;
+}
+
+.support-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 40px;
+}
+
+.support-content h2 {
+    font-size: 2.8rem;
+    color: var(--text-dark);
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.support-content p {
+    font-size: 1.3rem;
+    color: var(--text-muted);
+    margin-bottom: 50px;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.footer {
+    background-color: var(--text-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 0;
+}
+
+.footer p {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+/* ==========================================================================
+   Responsive Tasarım
+   ========================================================================== */
+@media (max-width: 992px) {
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .section-title {
+        font-size: 2.4rem;
+    }
+
+    .gallery-grid {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 24px;
+    }
+
+    .section-padding {
+        padding: 80px 0;
+    }
+
+    /* Mobil Menü */
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--white);
+        box-shadow: var(--shadow-md);
+        padding: 30px 0;
+    }
+
+    .nav-menu.active {
+        display: block;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .mobile-menu-icon {
+        display: block;
+    }
+
+    .modal-content {
+        padding: 40px 30px;
+    }
+
+    .modal-body h3 {
+        font-size: 1.8rem;
+    }
+
+    .modal-body p {
+        font-size: 1.1rem;
+    }
+}
